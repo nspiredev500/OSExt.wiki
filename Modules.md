@@ -1,4 +1,3 @@
-**Modules**<br>
 This is the list of current, working (or partially working) Modules
 
 Clock: A miniclock in the top left of the screen. I made this because Levak's NClock miniclock doesn't work on newer os versions. Currently it's flickering but I'm working on it. For configuation see modules/clock/readme.txt
