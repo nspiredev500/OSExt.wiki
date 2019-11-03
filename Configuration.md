@@ -6,7 +6,7 @@ I tried configuring the project as easy as possible. Just open the config.h file
 You will see lines like "#define MODULE_CLOCK". If there is "//" before the line it's commented and the module won't be included.<br>
 Currently there are not many possible conbinations, but in the future I won't be able to test every combination, so there may be compilation errors. These will be bugs and can be reported as issues.
 
-Some modules (currently settings if you use security) will be selected even if you commented them, because they are a dependency of another module. Don't try to remove the dependencies at the bottom of the file, it would only cause compilation errors,
+Some modules (currently settings if you use security) will be selected even if you commented them, because they are a dependency of another module. Don't try to remove the dependencies at the bottom of the file, it would only cause compilation errors.
 
 
 
