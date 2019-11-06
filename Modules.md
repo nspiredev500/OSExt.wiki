@@ -1,9 +1,9 @@
 This is the list of current, working (or partially working) Modules
 
-Clock:
+[Clock](https://github.com/nspiredev500/OSExt/wiki/Clock):
 A miniclock in the top left of the screen. I made this because Levak's NClock miniclock doesn't work on newer os versions. Currently it's flickering but I'm working on it. For configuation see modules/clock/readme.txt
 
-Settings:
+[Settings](https://github.com/nspiredev500/OSExt/wiki/Settings):
 Used to configure the other modules.
 To change settings:
 You can get to the (what will be a) desktop by holding ctrl + comma and get to the settings menu with ctrl + s.
